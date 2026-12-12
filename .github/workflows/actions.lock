@@ -8,7 +8,7 @@ workflows:
         - 'actions/setup-python@v7.1.0'
         - 'astral-sh/setup-uv@v10.4.0'
         - 'j178/prek-action@v3.1.2'
-        - 'rvben/rumdl@v0.2.55'
+        - 'rvben/rumdl@v0.3.11'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -30,8 +30,8 @@ dependencies:
         commit: 'sha1-ffc18817213fd6a7359ef0c4a8f3bcbc1590bee2'
         owner_id: 10510431
         repo_id: 1052387486
-    'rvben/rumdl@v0.2.55':
-        ref: 'v0.2.55'
-        commit: 'sha1-4997ff07b63c7a54d6a495ebcd3ce7f23ee1173f'
+    'rvben/rumdl@v0.3.11':
+        ref: 'v0.3.11'
+        commit: 'sha1-34f714c2914c35f30808824570a2666a6a6a88f9'
         owner_id: 5196381
         repo_id: 940812004
