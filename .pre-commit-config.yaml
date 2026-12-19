@@ -1,7 +1,7 @@
 repos:
   - repo: https://github.com/astral-sh/ruff-pre-commit
     # Ruff version.
-    rev: 39d9ac5938dadb73df0564a45f163e25ff9fa6e2 # frozen: v0.16.1
+    rev: 38633d9dcfcefeec97cfd6ca7d3466f08dd696d4 # frozen: v0.17.7
     hooks:
       # Run the linter.
       - id: ruff
@@ -31,11 +31,11 @@ repos:
 
   - repo: https://github.com/astral-sh/uv-pre-commit
     # uv version.
-    rev: 8ff2449591c8de025b17661ba76d60237a1ae62b # frozen: 0.12.1
+    rev: 2eebb15a678f00f4bbce9fd2eea72aa5213b3dbd # frozen: 0.13.15
     hooks:
       - id: uv-lock
 
   - repo: https://github.com/rvben/rumdl-pre-commit
-    rev: 4f7fb84c204d04a8b458ad18ca6cd63417d524a9 # frozen: v0.2.55
+    rev: 14c1b1b7aa21245e09a6dc92288a975e2c26071b # frozen: v0.4.2
     hooks:
       - id: rumdl
